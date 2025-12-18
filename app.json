@@ -1,24 +1,25 @@
 {
   "expo": {
-    "name": "table_app",
-    "slug": "table_app",
+    "name": "Table Master",
+    "slug": "table-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1a4d2e"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.tablemaster.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1a4d2e"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
